@@ -1,7 +1,7 @@
 
 # VirtuBox Infotech – Client Success Assessment
 
-**Candidate:** Sarvesh Ram  
+**Candidate:** Sarveshram A
 **Role:** Client Success Manager  
 **Company:** VirtuBox Infotech Private Limited  
 **Qualification:** B.E. CSE (Artificial Intelligence & Machine Learning) – Pursuing  
